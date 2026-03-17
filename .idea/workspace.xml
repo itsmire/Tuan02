@@ -1,0 +1,594 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ea19a97f-b991-49b6-a863-a5df4d978876" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/factory/Database.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/factory/DatabaseFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/factory/MySQLDatabase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/factory/PostgresDatabase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/decorator/BasicOrder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/decorator/GiftWrapDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/decorator/OrderDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/decorator/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/state/CancelledState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/state/DeliveredState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/state/NewOrderState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/state/OrderState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/state/ProcessingState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/strategy/ExpressShipping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/strategy/ShippingStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/order/strategy/StandardShipping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/payment/decorator/DiscountDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/payment/decorator/PaymentDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/payment/decorator/ProcessingFeeDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/payment/strategy/CreditCardPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/payment/strategy/PaymentStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/payment/strategy/PaypalPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/singleton/DatabaseConnection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/tax/decorator/DiscountDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/tax/strategy/LuxuryTax.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/tax/strategy/TaxStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/iuh/fit/tax/strategy/VATTax.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I04WVY3.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I0BF2P8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I0DR3C1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I0ECUBV.bson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I0FQ3DZ.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I0MGNWC.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I0R9GKP.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I0X5DNF.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I11DT64.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I11X251.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I1EC65W.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I200VHG.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I26DJJX.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I27C1DR.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I27RY5T.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I27SUNH.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I2B94KC.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I2KF62M.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I2XUH7D.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I30T9DI.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I32HA5N" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I3HAC6H.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I3URH11.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I3Y8PDA.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I3ZP81A.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I429D7P.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I4H050R.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I4HRP4J.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I4M2JZ6" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I4N0502.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I4QLLIH.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I4RZE2W.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I4Z2OR4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I57K58K.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I5ID195.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I5JAVEH.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I5R5ETP.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I5RS5MU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I5SS4CQ.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I5VQLAD.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I63T6QK.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I65TR8R.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I676H8A.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6A4ENY.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6CXU3R" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6ELVQJ.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6T5NZ0.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6TQOEK.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6U4F4F.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6U4RK9.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I6WX08K.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I778HW5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I7AAPDW.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I7ETGQQ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I7JNQXC.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I7LXGSR" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I7WCP9F.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I842DHM.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I8533LI.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I8L1NHT.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I93MX2W.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I9DF3US" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I9IFBHS.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$I9UXLPL.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IAA4O7R.wmv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IACFR4P.wmv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IAEDNY7.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IAOI1O4.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IAPEP4H.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IARGN0B.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IB3SDVG.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IB8N7NT.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IBI1XUZ.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IBIGPDW.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IBOMDDM.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IC0GI16.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IC4FZS4.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IC74JJC.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IC8Q92X.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICA6CMH.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICC3ZNO.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICCU7DF.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICDT177.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICNLGXQ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICRD62J.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICUOXKC.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ICY8UFP.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ID0MOV5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ID6BX49.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IDC9X16.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IDRB1F3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IDTRSI8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IEFBGNW.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IEN09IN.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IFDGUXZ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IFJY889.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IFLPBS1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IFT8AY4.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IFY5IFU.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IG9WU5B.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IGEQEF6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IGTS6CF.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IGYLZLX.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IHFJT22.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IHX18IF.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IHZULN4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$II71QTR.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IIAHZTB.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IIGU861.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IIKBWMO.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IIXA61G.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IJAG4AI.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IJC9E5X.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IJLKMYD.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IK5NK1I" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IK9QKTO.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IKA0KA7.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IKF6QIE.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IKN6BKD.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IKQ2ACL.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IKV659N.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IL1WNJU" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IL41000.bson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ILFPIQN.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ILSVLGU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IM70GI3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IMBSFKB.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IMCJ6U7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IMN6OGG.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IMPMRT1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IMSCVX5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IMWU2A5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IMZ999I.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$INGZVJF.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$INKSMOV.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$INMG2C4.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$INOGB3X.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$INS7M1B.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IOIVE1P.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IOM7A85.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ION3YY0.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IOQ9RSP.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IOWN9BA" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IP2GSH8.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IP47JKQ.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IP6JZCI.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IP7XUYA.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IPFKG86" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IQ4TMK3.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IQ8LFAE.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IQKZLB1.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IQY8CF9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IQZH6ZM.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IR4M0QP.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IRCON0B.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IREKNEL.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IRGAJCQ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IRHAWO4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IRO9NTQ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IRQDAYK.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IRZ24E6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IRZRFUC.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IS1V8MB.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IS3MVAU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IS7VJFE.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IS92NJE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ISCBNEA.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ISQKPOZ.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IT1JN69.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IT7ALZN" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IT9583Q.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ITADX6G.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ITEJTZP.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ITEWWIW.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ITRTB6S.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ITW8S8N.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ITZYJAO.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IU6W841" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IU8WW6P.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IUE0X1C.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IUNSSF4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IV22Z7B.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVB2KP6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVDORUU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVFWOID.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVGN2I8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVIGRW1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVJYMLD.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVOGIZZ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVPGVMS.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IVWDIB5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IW64UG0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IWC9KI9.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IWCT7PE.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IWHBM0L.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IX3DB93.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IX7MGWT.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IXCUK8M.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IXFLJ6B.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IXIIY11.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IXVC50O.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IXX1AJ7.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IXZTG6J.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IY1M996" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IY5BR3O.bson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IY9F5D3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IYDREU8.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IYITQJZ.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IYLB8YR.wmv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IYPBNKD.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IYR8JO9" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IYYFGWW.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IZ0W35U.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IZ8DUF6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IZDY0UV.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IZGR8UZ.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IZJIT40.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IZWV744.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$IZZS1O0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R04WVY3.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R0BF2P8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R0DR3C1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R0ECUBV.bson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R0FQ3DZ.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R0MGNWC.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R0R9GKP.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R0X5DNF.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R11DT64.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R11X251.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R1EC65W.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R200VHG.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R26DJJX.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R27C1DR.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R27RY5T.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R27SUNH.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R2B94KC.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R2KF62M.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R2XUH7D.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R30T9DI.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R3HAC6H.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R3URH11.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R3Y8PDA.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R3ZP81A.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R429D7P.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R4H050R.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R4HRP4J.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R4N0502.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R4QLLIH.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R4RZE2W.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R4Z2OR4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R57K58K.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R5ID195.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R5JAVEH.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R5R5ETP.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R5RS5MU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R5SS4CQ.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R5VQLAD.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R63T6QK.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R65TR8R.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R676H8A.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R6A4ENY.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R6ELVQJ.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R6T5NZ0.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R6TQOEK.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R6U4F4F.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R6U4RK9.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R6WX08K.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R778HW5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R7AAPDW.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R7ETGQQ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R7JNQXC.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R7WCP9F.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R842DHM.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R8533LI.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R8L1NHT.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R93MX2W.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R9IFBHS.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$R9UXLPL.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RAA4O7R.wmv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RACFR4P.wmv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RAEDNY7.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RAOI1O4.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RAPEP4H.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RARGN0B.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RB3SDVG.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RB8N7NT.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RBI1XUZ.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RBIGPDW.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RBOMDDM.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RC0GI16.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RC4FZS4.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RC74JJC.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RC8Q92X.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCA6CMH.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCC3ZNO.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCCU7DF.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCDT177.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCNLGXQ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCRD62J.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCUOXKC.mp4" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RCY8UFP.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RD0MOV5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RD6BX49.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RDC9X16.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RDRB1F3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RDTRSI8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$REFBGNW.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$REN09IN.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RFDGUXZ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RFJY889.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RFLPBS1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RFT8AY4.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RFY5IFU.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RG9WU5B.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RGEQEF6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RGTS6CF.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RGYLZLX.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RHFJT22.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RHX18IF.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RHZULN4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RI71QTR.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RIAHZTB.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RIGU861.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RIKBWMO.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RIXA61G.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RJAG4AI.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RJC9E5X.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RJLKMYD.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RK9QKTO.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RKA0KA7.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RKF6QIE.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RKN6BKD.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RKQ2ACL.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RKV659N.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RL41000.bson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RLFPIQN.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RLSVLGU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RM70GI3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RMBSFKB.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RMCJ6U7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RMN6OGG.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RMPMRT1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RMSCVX5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RMWU2A5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RMZ999I.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RNGZVJF.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RNKSMOV.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RNMG2C4.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RNOGB3X.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RNS7M1B.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ROIVE1P.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ROM7A85.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RON3YY0.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$ROQ9RSP.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RP2GSH8.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RP47JKQ.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RP6JZCI.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RP7XUYA.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RPFKG86" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RQ4TMK3.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RQ8LFAE.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RQKZLB1.thmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RQY8CF9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RQZH6ZM.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RR4M0QP.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RRCON0B.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RREKNEL.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RRGAJCQ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RRHAWO4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RRO9NTQ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RRQDAYK.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RRZ24E6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RRZRFUC.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RS1V8MB.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RS3MVAU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RS7VJFE.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RSCBNEA.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RSQKPOZ.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RT1JN69.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RT7ALZN/test.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RT9583Q.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RTADX6G.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RTEJTZP.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RTEWWIW.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RTRTB6S.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RTW8S8N.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RTZYJAO.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RU8WW6P.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RUE0X1C.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RUNSSF4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RV22Z7B.mpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVB2KP6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVDORUU.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVFWOID.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVGN2I8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVJYMLD.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVOGIZZ.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVPGVMS.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RVWDIB5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RW64UG0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RWC9KI9.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RWCT7PE.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RWHBM0L.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RX3DB93.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RX7MGWT.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RXCUK8M.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RXFLJ6B.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RXIIY11.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RXVC50O.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RXX1AJ7.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RXZTG6J.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RY5BR3O.bson" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RY9F5D3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RYDREU8.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RYITQJZ.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RYLB8YR.wmv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RYPBNKD.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RYYFGWW.pptx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RZ0W35U.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RZ8DUF6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RZDY0UV.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RZGR8UZ.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RZJIT40.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RZWV744.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../$RECYCLE.BIN/S-1-5-21-3740636179-1342676423-2307232955-1001/$RZZS1O0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/Hinh anh minh chung/Cau 1.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/Hinh anh minh chung/Cau 2.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/Hinh anh minh chung/Cau 3.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/Hinh anh minh chung/Cau 4.PNG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/html/Ketqua.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/js/Cau1.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/js/Cau2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/js/Cau3.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../PTGDUD_ThucHanh_Buoi1-main/js/Cau4.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3AtGIWZy7fX1KEm92d2yllBDi08" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Main.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "T:/DesignPatternPart1/src/main/java/iuh/fit/Main.java",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ea19a97f-b991-49b6-a863-a5df4d978876" name="Changes" comment="" />
+      <created>1773404384848</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773404384848</updated>
+      <workItem from="1773404384852" duration="182000" />
+      <workItem from="1773405460909" duration="99000" />
+      <workItem from="1773406103683" duration="1515000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="executable:docker" />
+    <option featureType="dependencySupport" implementationName="executable:kubectl" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/iuh/fit/Main.java</url>
+          <line>49</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/iuh/fit/Main.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
